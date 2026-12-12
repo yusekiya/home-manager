@@ -65,7 +65,6 @@
       librsvg
       lua
       lua-language-server
-      gnumake
       mise
       neovim
       nixd
@@ -114,6 +113,7 @@
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       bubblewrap
       gcc
+      gnumake
       llvm
       socat
     ];
