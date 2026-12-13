@@ -4,8 +4,14 @@
 
 ### macOS
 
-[Determinate Nix](https://docs.determinate.systems/) をインストールする．
-公式ページからインストーラをダウンロードするか，以下のコマンドを実行する．
+NixOS communityが管理している公式の [Nix installer](https://github.com/NixOS/nix-installer) を使用する．
+
+```bash
+curl -sSfL https://channels.nixos.org/nix-latest/nix-installer | sh -s -- install --enable-flakes
+```
+
+または，[Determinate Nix](https://docs.determinate.systems/) をインストールする．
+以下のページからインストーラをダウンロードするか，以下のコマンドを実行する．
 
 ```bash
 curl -fsSL -o /tmp/determinate-nix.pkg \
